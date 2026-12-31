@@ -8,7 +8,7 @@
   },
   "dependencies": {
     "hono": "^4.12.14",
-    "rx-nostr": "^3.7.4"
+    "rx-nostr": "^3.7.8"
   },
   "devDependencies": {
     "@types/node": "^25.6.0",
