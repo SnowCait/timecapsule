@@ -21,8 +21,9 @@
     "DEFAULT_RELAYS": [
       "wss://nos.lol/",
       "wss://relay.damus.io/",
-      "wss://nostr.mom/",
       "wss://relay.primal.net/",
+      "wss://relay.ditto.pub/",
+      "wss://relay.nostrcheck.me/",
     ],
   },
 }
