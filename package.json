@@ -13,6 +13,6 @@
   "devDependencies": {
     "@types/node": "^25.6.0",
     "nostr-typedef": "^0.13.0",
-    "wrangler": "^4.84.1"
+    "wrangler": "^4.176.0"
   }
 }
